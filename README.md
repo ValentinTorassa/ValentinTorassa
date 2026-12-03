@@ -1,13 +1,20 @@
 <!-- Text between brain:<section>:start and brain:<section>:end markers is generated from the Brain by scripts/sync_from_brain.py. Edit it there, not here. -->
-<h1 align="center">Valentín Torassa Colombero</h1>
-
+<p align="center">
+  <a href="https://valentorassa.com/en"><img src="assets/terminal.svg" alt="valen@vt-security:~$ whoami - Valentín Torassa Colombero" /></a>
+</p>
 <p align="center">
   <strong>Cybersecurity & Backend Engineer · Cloud Security · Go · Linux · Open Source</strong>
 </p>
-
 <p align="center">
   Building secure systems for AI agents and teaching practical technology through VT Security.
 </p>
+<p align="center">
+  <a href="https://valentorassa.com/en#research"><img src="assets/btn-projects.svg" alt="Explore projects" height="42" /></a>
+  <a href="https://vtsecurity.com.ar"><img src="assets/btn-blog.svg" alt="Read the blog" height="42" /></a>
+  <a href="https://valentorassa.com/en#contact"><img src="assets/btn-contact.svg" alt="Contact" height="42" /></a>
+</p>
+
+<img src="assets/divider.svg" alt="" width="100%" />
 
 I am a Cybersecurity and Backend Engineer based in Rosario, Argentina. I build and secure cloud-backed systems, with a particular interest in identity, permissions, observability, and the Linux and networking layers underneath modern abstractions.
 
@@ -16,6 +23,10 @@ Alongside my professional work, I create open-source software and practical Span
 I write long-form technical notes at **[vtsecurity.com.ar](https://vtsecurity.com.ar)** - Linux, Git and security, with the diagrams and the exact commands I actually use. I care about work that leaves reviewable evidence: running code, [labs](https://securitylabs.valentorassa.com/), documentation, tests, research, and [talks](https://valentorassa.com/charlas).
 
 I am writing **[No podés defender lo que no entendés](https://valentorassa.com/libro)**, a book in preparation about Linux, systems, and security. The outline and waitlist are available on its page. **[Apuntes](https://vtsecurity.com.ar/apuntes)** is my fortnightly newsletter, and my research publications are collected on **[ORCID](https://orcid.org/0009-0005-7980-4128)**.
+
+<img src="assets/divider.svg" alt="" width="100%" />
+
+<img src="assets/label-up-experience.svg" alt="" height="28" />
 
 ## Current role & focus
 
@@ -35,6 +46,10 @@ I am writing **[No podés defender lo que no entendés](https://valentorassa.com
 Previously, I worked as a Cybersecurity & Compliance Analyst at Teramot, a Cybersecurity Analyst at Consulting IT, and a Teaching Assistant for Computer Architecture II at Universidad Abierta Interamericana.
 <!-- brain:role:end -->
 
+<img src="assets/divider.svg" alt="" width="100%" />
+
+<img src="assets/label-up-projects.svg" alt="" height="28" />
+
 ## Projects & open source
 
 <!-- brain:projects:start -->
@@ -51,73 +66,54 @@ Previously, I worked as a Cybersecurity & Compliance Analyst at Teramot, a Cyber
 - **[VT-Terminal-Project](https://github.com/ValentinTorassa/VT-Terminal-Project)** - A reproducible macOS and Linux terminal environment with Zsh, Ghostty, modern CLI tools, searchable cheatsheets, and AI-assisted workflows. Its [`ide/`](https://github.com/ValentinTorassa/VT-Terminal-Project/tree/main/ide) folder holds an AI-native Zed setup with MCP integrations, inline assistance, and structured Git review, conflict-resolution, and diff workflows. Versioned [releases](https://github.com/ValentinTorassa/VT-Terminal-Project/releases) since v1.0.0, with a one-line install.
 <!-- brain:projects:end -->
 
+<img src="assets/label-up-contribution.svg" alt="" height="28" />
+
 ### Contribution highlight
 
 My merged Podman contribution, **[Add <code>--retry</code> support to <code>manifest push</code> - PR #28637](https://github.com/podman-container-tools/podman/pull/28637)**, added <code>--retry</code> and <code>--retry-delay</code> across the CLI, local and remote clients, REST API, manpages, Swagger documentation, and end-to-end tests.
 
 It is a small feature with a production lesson behind it: reliable infrastructure requires explicit behavior for temporary network and registry failures.
 
+<img src="assets/divider.svg" alt="" width="100%" />
+
+<img src="assets/label-up-stack.svg" alt="" height="28" />
+
 ## Technical toolkit
 
 These are the technologies I use across secure backend systems, cloud infrastructure, identity, observability, and systems engineering.
 
-**Backend and data**
-
+<p><b>Backend and data</b></p>
 <p>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C Sharp" />
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" />
-  <img src="https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white" alt="OpenAPI" />
-  <img src="https://img.shields.io/badge/NATS-27AAE1?style=for-the-badge&logo=natsdotio&logoColor=white" alt="NATS" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+  <img src="https://skillicons.dev/icons?i=go,py,rust,cs,dotnet,ts,react,postgres&theme=dark&perline=10" alt="go, py, rust, cs, dotnet, ts, react, postgres" />
+</p>
+<p>
+  <img src="assets/tags-backend.svg" alt="" />
 </p>
 
-**Cloud and operations**
-
+<p><b>Cloud and operations</b></p>
 <p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/ECS_%2F_Fargate-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS ECS and Fargate" />
-  <img src="https://img.shields.io/badge/AWS_IAM-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS IAM" />
-  <img src="https://img.shields.io/badge/CloudTrail-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS CloudTrail" />
-  <img src="https://img.shields.io/badge/GuardDuty-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS GuardDuty" />
-  <img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white" alt="Podman" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
+  <img src="https://skillicons.dev/icons?i=aws,terraform,docker,githubactions&theme=dark&perline=10" alt="aws, terraform, docker, githubactions" />
+</p>
+<p>
+  <img src="assets/tags-cloud.svg" alt="" />
 </p>
 
-**Security and compliance**
-
+<p><b>Security and compliance</b></p>
 <p>
-  <img src="https://img.shields.io/badge/OAuth_2.1-EB5424?style=for-the-badge&logo=auth0&logoColor=white" alt="OAuth 2.1" />
-  <img src="https://img.shields.io/badge/OpenID_Connect-F78C40?style=for-the-badge&logo=openid&logoColor=white" alt="OpenID Connect" />
-  <img src="https://img.shields.io/badge/JWT_%2F_JWKS-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT and JWKS" />
-  <img src="https://img.shields.io/badge/Secrets_Handling-6F42C1?style=for-the-badge&logo=1password&logoColor=white" alt="Secrets handling" />
-  <img src="https://img.shields.io/badge/SOC_2-6F42C1?style=for-the-badge" alt="SOC 2" />
-  <img src="https://img.shields.io/badge/ISO%2FIEC_27001-0052CC?style=for-the-badge" alt="ISO IEC 27001" />
+  <img src="assets/tags-security.svg" alt="" />
 </p>
 
-**Linux, containers, and networking**
-
+<p><b>Linux, containers, and networking</b></p>
 <p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" alt="Debian" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/systemd-000000?style=for-the-badge&logo=linux&logoColor=white" alt="systemd" />
-  <img src="https://img.shields.io/badge/WireGuard-88171A?style=for-the-badge&logo=wireguard&logoColor=white" alt="WireGuard" />
-  <img src="https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white" alt="MikroTik" />
-  <img src="https://img.shields.io/badge/TCP%2FIP-1F6FEB?style=for-the-badge" alt="TCP IP networking" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,bash,git,github&theme=dark&perline=10" alt="linux, debian, ubuntu, bash, git, github" />
 </p>
+<p>
+  <img src="assets/tags-linux.svg" alt="" />
+</p>
+
+<img src="assets/divider.svg" alt="" width="100%" />
+
+<img src="assets/label-up-education.svg" alt="" height="28" />
 
 ## Education & certifications
 
@@ -130,6 +126,10 @@ These are the technologies I use across secure backend systems, cloud infrastruc
 - **Linux Foundation Certified IT Associate (LFCA)** - issued Apr. 2026, valid through Apr. 2028
 - **Huawei Certified ICT Associate, Datacom (HCIA-Datacom)**
 <!-- brain:education:end -->
+
+<img src="assets/divider.svg" alt="" width="100%" />
+
+<img src="assets/label-up-talks.svg" alt="" height="28" />
 
 ## Teaching, speaking & research
 
@@ -164,24 +164,30 @@ I am an **AWS Community Builder**, in my first year in the programme.
 - **WICC 2024:** *Seguridad en redes wifi: estrategias de detección y expulsión de intrusos*
 <!-- brain:talks:end -->
 
+<img src="assets/divider.svg" alt="" width="100%" />
+
+<p align="center"><img src="assets/label-up-contact.svg" alt="" height="28" /></p>
 <h2 align="center">Find me online</h2>
 
 <p align="center">
-  <a href="https://valentorassa.com/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://vtsecurity.com.ar"><img src="https://img.shields.io/badge/Blog-0B1120?style=for-the-badge&logo=rss&logoColor=FF6600" alt="Blog" /></a>
-  <a href="https://github.com/ValentinTorassa"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/valetorassa/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.youtube.com/@vtcibersecurity"><img src="https://img.shields.io/badge/YouTube_Channel-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube channel" /></a>
-  <a href="https://www.tiktok.com/@vtsecurity"><img src="https://img.shields.io/badge/TikTok-25F4EE?style=for-the-badge&logo=tiktok&logoColor=black" alt="TikTok" /></a>
-  <a href="https://www.instagram.com/vtsecurity/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://x.com/ValenSecurity"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://bsky.app/profile/vtsecurity.bsky.social"><img src="https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky" /></a>
-  <a href="https://www.threads.com/@vt_security_"><img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads" /></a>
-  <a href="https://www.facebook.com/vtsecurity"><img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
-  <a href="https://discord.com/invite/z6cr5JF6bJ"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="mailto:valentin.torassa.colombero@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://valentorassa.com/"><img src="https://img.shields.io/badge/Portfolio-121212?style=for-the-badge&logo=firefoxbrowser&logoColor=A3A3A3&labelColor=121212" alt="Portfolio" /></a>
+  <a href="https://vtsecurity.com.ar"><img src="https://img.shields.io/badge/Blog-121212?style=for-the-badge&logo=rss&logoColor=A3A3A3&labelColor=121212" alt="Blog" /></a>
+  <a href="https://github.com/ValentinTorassa"><img src="https://img.shields.io/badge/GitHub-121212?style=for-the-badge&logo=github&logoColor=A3A3A3&labelColor=121212" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/valetorassa/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-121212?style=for-the-badge&logo=linkedin-white&labelColor=121212" alt="LinkedIn" /></a>
+  <a href="https://www.youtube.com/@vtcibersecurity"><img src="https://img.shields.io/badge/YouTube-121212?style=for-the-badge&logo=youtube&logoColor=A3A3A3&labelColor=121212" alt="YouTube" /></a>
+  <a href="https://www.tiktok.com/@vtsecurity"><img src="https://img.shields.io/badge/TikTok-121212?style=for-the-badge&logo=tiktok&logoColor=A3A3A3&labelColor=121212" alt="TikTok" /></a>
+  <a href="https://www.instagram.com/vtsecurity/"><img src="https://img.shields.io/badge/Instagram-121212?style=for-the-badge&logo=instagram&logoColor=A3A3A3&labelColor=121212" alt="Instagram" /></a>
+  <a href="https://x.com/ValenSecurity"><img src="https://img.shields.io/badge/X-121212?style=for-the-badge&logo=x&logoColor=A3A3A3&labelColor=121212" alt="X" /></a>
+  <a href="https://bsky.app/profile/vtsecurity.bsky.social"><img src="https://img.shields.io/badge/Bluesky-121212?style=for-the-badge&logo=bluesky&logoColor=A3A3A3&labelColor=121212" alt="Bluesky" /></a>
+  <a href="https://www.threads.com/@vt_security_"><img src="https://img.shields.io/badge/Threads-121212?style=for-the-badge&logo=threads&logoColor=A3A3A3&labelColor=121212" alt="Threads" /></a>
+  <a href="https://www.facebook.com/vtsecurity"><img src="https://img.shields.io/badge/Facebook-121212?style=for-the-badge&logo=facebook&logoColor=A3A3A3&labelColor=121212" alt="Facebook" /></a>
+  <a href="https://discord.com/invite/z6cr5JF6bJ"><img src="https://img.shields.io/badge/Discord-121212?style=for-the-badge&logo=discord&logoColor=A3A3A3&labelColor=121212" alt="Discord" /></a>
+  <a href="mailto:valentin.torassa.colombero@gmail.com"><img src="https://img.shields.io/badge/Email-121212?style=for-the-badge&logo=gmail&logoColor=A3A3A3&labelColor=121212" alt="Email" /></a>
 </p>
 
 <p align="center">
   Rosario, Argentina · UTC-3
+</p>
+<p align="center">
+  <img src="assets/footer.svg" alt="exit - logout" />
 </p>
