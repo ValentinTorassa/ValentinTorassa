@@ -8,11 +8,6 @@
 <p align="center">
   Building secure systems for AI agents and teaching practical technology through VT Security.
 </p>
-<p align="center">
-  <a href="https://valentorassa.com/en#research"><img src="assets/btn-projects.svg" alt="Explore projects" height="42" /></a>
-  <a href="https://vtsecurity.com.ar"><img src="assets/btn-blog.svg" alt="Read the blog" height="42" /></a>
-  <a href="https://valentorassa.com/en#contact"><img src="assets/btn-contact.svg" alt="Contact" height="42" /></a>
-</p>
 
 <img src="assets/divider.svg" alt="" width="100%" />
 
