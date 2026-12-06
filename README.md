@@ -139,6 +139,8 @@ I am writing my first book, ***No podés defender lo que no entendés*** (in Spa
 
 <!-- brain:community:start -->
 I am an **AWS Community Builder**, in my first year in the programme.
+
+I received the [IBM Contributor 2026](https://www.credly.com/badges/a61f7b8b-0490-4132-aa1e-d779dcfb9238/public_url) badge through the IBM Rising Champions program.
 <!-- brain:community:end -->
 
 <!-- brain:talks:start -->
