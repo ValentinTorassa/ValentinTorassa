@@ -113,7 +113,7 @@ These are the technologies I use across secure backend systems, cloud infrastruc
 ## Education & certifications
 
 <!-- brain:education:start -->
-- **Information Systems Engineering**, Universidad Abierta Interamericana - final year, expected Dec. 2026
+- **Information Systems Engineering**, Universidad Abierta Interamericana - completed Dec. 2026
 - **Information Systems Analyst**, Universidad Abierta Interamericana - completed Dec. 2024, GPA 9.25/10
 - **Teaching module for university teaching assistants**, Universidad Abierta Interamericana - module certificate, 2026
 - **CompTIA Security+ (SY0-701)** - issued Feb. 2026, valid through Feb. 2029
